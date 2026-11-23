@@ -1,0 +1,13 @@
+# Release assets go on the Releases page only, never into git.
+*.zip
+*.7z
+*.pdf
+*.xlsx
+*.sha256
+# Never commit source or local files.
+*.lua
+*.py
+.env
+*.log
+.DS_Store
+Thumbs.db
