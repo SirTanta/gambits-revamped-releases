@@ -206,9 +206,9 @@ Open `VERSION.txt` in your XI Forever folder to see your version.
 
 | XI Forever version | Gambits Revamped | Played in game? |
 |---|---|---|
-| v0.4.30 | 0.1.5c (next release, not published yet) | **Not yet.** Checked by tests on the real v0.4.30 files only. The current release refuses v0.4.30. |
-| v0.4.29 | 0.1.5b and later | Yes, on 0.1.5b |
-| v0.4.28 | 0.1.5b and later | Yes, on 0.1.5b |
+| v0.4.30 | 0.1.5c (test build) | **Not yet.** Checked by tests on the real v0.4.30 files only. 0.1.5b refuses v0.4.30, so use 0.1.5c. |
+| v0.4.29 | 0.1.5b and 0.1.5c | Yes, on 0.1.5b |
+| v0.4.28 | 0.1.5b and 0.1.5c | Yes, on 0.1.5b |
 | v0.4.15 to v0.4.24 | accepted by the installer | No |
 | v0.4.25 to v0.4.27, and v0.4.31 or later | **refused** | The installer changes nothing |
 
@@ -220,7 +220,7 @@ Each release page offers up to three files. Pick by your situation:
 
 1. **The full installer** (`Gambits-Revamped-<version>-for-XI-Forever-<version>.zip`). Works from nothing. If you are not sure, take this one.
 2. **The patch "update from 0.1.5b"**. For players who already have Gambits Revamped installed and working. It changes only the add-on's own files and does **not** put the XI Forever hooks back.
-3. **The patch "update from live v0.4.30"**. For players who had Gambits Revamped, then updated XI Forever to v0.4.30, so XI Forever replaced the hooked files. It puts the hooks back, with a backup and a revert. (Offered on releases that include it.)
+3. **The patch "update from live v0.4.30"**. For players who had Gambits Revamped, then updated XI Forever to v0.4.30, so XI Forever replaced the hooked files. It puts the hooks back, with a backup and a revert. (Offered on 0.1.5c.)
 
 ## Install in two minutes
 
@@ -343,6 +343,7 @@ See the [Releases page](../../releases) for every version, with notes, files and
 
 | Version | For XI Forever | Status |
 |---|---|---|
+| 0.1.5c | v0.4.28, v0.4.29 and v0.4.30 | Test build. Adds XI Forever v0.4.30 support. Not yet played in game on v0.4.30. Alliances with Gambits mates are untested. Three downloads: full installer, patch from 0.1.5b, patch from live v0.4.30. |
 | 0.1.5b | v0.4.28 and v0.4.29 | First public release. Played in game on v0.4.29. |
 
 ## Wiki and manuals
