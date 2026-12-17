@@ -26,6 +26,7 @@ This repository holds downloads and manuals only. There is no source code here.
 - [Known issues](#known-issues)
 - [Troubleshooting](#troubleshooting)
 - [Report a problem](#report-a-problem)
+- [Videos](#videos)
 - [Release history](#release-history)
 - [Wiki and manuals](#wiki-and-manuals)
 - [Licence](#licence)
@@ -282,6 +283,16 @@ The release page and the manual list the current known issues for that version. 
 - Or post in the Gambits Revamped channel on Discord.
 
 Please include the version and build, your XI Forever version, what happened, the steps to repeat it, any chat or log lines, and screenshots. If the game froze, leave it frozen and say so before you close it.
+
+## Videos
+
+Videos of Gambits Revamped running in XI Forever Offline:
+
+- https://youtu.be/EaI9bDOiY44
+- https://youtu.be/qGjzHNB0p54
+- https://youtu.be/eBnt3yoRARs
+
+Some of these were recorded on earlier test versions, so what you see may differ from the current release.
 
 ## Release history
 
