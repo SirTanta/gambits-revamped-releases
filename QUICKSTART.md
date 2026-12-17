@@ -4,13 +4,13 @@ Gambits Revamped gives your Squad mates rules to follow in XI Forever Offline: h
 
 ## You need
 
-- XI Forever Offline v0.4.15 to v0.4.24
-- Python 3 installed
+- XI Forever Offline v0.4.28 or v0.4.29 (v0.4.30 is next; the installer refuses versions it does not know and changes nothing)
+- Nothing else. No Python needed.
 
 ## Install
 
 1. Close the launcher, the game and the server.
-2. Download the zip from the [Releases page](../../releases) (pick the newest, unless you were told otherwise). Check its SHA-256 against the published `.sha256` file.
+2. Download the zip from the [Releases page](../../releases) (pick the newest, unless you were told otherwise). Check its SHA-256 against the value on the release page.
 3. Unzip it to a normal folder.
 4. Run **Install Gambits Revamped.bat**. It finds your game folder and ends with `DONE`. A backup is saved under `<game>\backups`.
 5. Start the launcher, the server and the game. Turn the add-on on from the launcher's Addons page if it is not on already.
@@ -29,7 +29,7 @@ Run **Restore XI Forever.bat** and pick the backup you want. It puts the game ba
 
 ## Report a problem
 
-Run **Report a Problem.bat**, or open an issue on this repository. Include the time, your job, what was open, and what happened. If the game froze, leave it frozen and tell us before you close it.
+Run **Report a Problem.bat**, or open an issue on this repository. The full guide is in the [README](README.md) and the [wiki](../../wiki). Include the time, your job, what was open, and what happened. If the game froze, leave it frozen and tell us before you close it.
 
 ## Good to know
 
