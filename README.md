@@ -286,14 +286,15 @@ Please include the version and build, your XI Forever version, what happened, th
 
 ## Videos
 
-Videos of Gambits Revamped running in XI Forever Offline:
+Videos of Gambits Revamped running in XI Forever Offline, newest first. All of them were recorded on earlier test versions, before 0.1.5b, so what you see may differ from the current release.
 
-- https://youtu.be/EaI9bDOiY44
-- https://youtu.be/qGjzHNB0p54
-- https://youtu.be/eBnt3yoRARs
-- https://youtu.be/nQ9Jzn5r7N0
+| Date | Video | What it shows |
+|---|---|---|
+| 2026-12-10 | [Gambits and GearSwap, Test Build 0.1.1](https://youtu.be/EaI9bDOiY44) (4 min) | The 0.1.1 test build: picking a target, a condition and an action, and Gear Gambits (GearSwap) changing gear when you stand, fight, cast or use a weapon skill. Has chapters. |
+| 2026-12-09 | [5 minute Gambits Revamped demo](https://youtu.be/qGjzHNB0p54) (5 min) | A 5 minute fight with Squad mates running Gambits Revamped rules. |
+| 2026-12-07 | [Gambits Revamped demo](https://youtu.be/eBnt3yoRARs) (1 min 41 s) | An early demo. |
+| 2026-11-22 | [Menu demo](https://youtu.be/nQ9Jzn5r7N0) (2 min 26 s) | The first look at the `/gambit` menu, from before most of the features existed. |
 
-Some of these were recorded on earlier test versions, so what you see may differ from the current release.
 
 ## Release history
 
