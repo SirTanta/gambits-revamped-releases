@@ -75,6 +75,20 @@ Real screenshots of the `/gambit` window in the game. The squad bar is on top, w
 |---|---|
 | ![Gear Gambits: the built-in GearSwap-style editor, live sets and what is worn now](docs/img/gambits-gear-gambits.webp) | ![The Ask the squad window and the floating Gambits button in game](docs/img/gambits-ask-and-button.webp) |
 
+A closer look, from a 0.1.5 test build:
+
+| Ask the squad | Options, with the four Revamped overrides | Gear window |
+|---|---|---|
+| ![Ask the squad: buffs, recovery, travel, squad orders and teleport](docs/img/ask-the-squad.webp) | ![Options: theme, the four Revamped override switches, lists, debug report and About](docs/img/options-panel.webp) | ![The small Gear window, and the same window with Switches, Modes and Sets open](docs/img/gear-mini-window-tall.webp) |
+
+| Your own character's gambit rows (PLD) | Gear Gambits editor | Choosing a piece of gear |
+|---|---|---|
+| ![The player gambit rows editor for a Paladin](docs/img/player-gambit-rows.webp) | ![Gear Gambits editor with the stat table and swap changes](docs/img/gear-gambits-editor.webp) | ![Choosing a piece for a slot, with item details and Confirm](docs/img/gear-gambits-piece-chooser.webp) |
+
+| A mate's Gear Gambits, live | The whole window: first-run question, squad bar, THF list and gear |
+|---|---|
+| ![A mate's Gear Gambits Live tab: what she wears and what your gear gives](docs/img/mate-gear-live.webp) | ![The first-run question, the squad bar and a mate's Gear Gambits](docs/img/squad-overview-thf-gear.webp) |
+
 From an earlier test build:
 
 | The window, a tour | Your own character's panel | Next to XI Forever's Squads window | In a fight |
