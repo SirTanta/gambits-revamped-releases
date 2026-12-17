@@ -8,6 +8,18 @@
 
 **[Download the latest release](https://github.com/SirTanta/gambits-revamped-releases/releases/latest)** | [All releases](https://github.com/SirTanta/gambits-revamped-releases/releases) | [Wiki](https://github.com/SirTanta/gambits-revamped-releases/wiki)
 
+### Watch it
+
+[![Gambits and GearSwap, Test Build 0.1.1, 4 min](https://img.youtube.com/vi/EaI9bDOiY44/hqdefault.jpg)](https://youtu.be/EaI9bDOiY44)
+
+**Gambits and GearSwap, Test Build 0.1.1** (4 min, 2026-12-10). Click the picture to play it on YouTube. More videos are in [Videos](#videos).
+
+| [![5 minute demo](https://img.youtube.com/vi/qGjzHNB0p54/mqdefault.jpg)](https://youtu.be/qGjzHNB0p54) | [![Demo](https://img.youtube.com/vi/eBnt3yoRARs/mqdefault.jpg)](https://youtu.be/eBnt3yoRARs) | [![Menu demo](https://img.youtube.com/vi/nQ9Jzn5r7N0/mqdefault.jpg)](https://youtu.be/nQ9Jzn5r7N0) |
+|---|---|---|
+| 5 minute demo, 12-09 | Demo, 12-07 | Menu demo, 11-22 |
+
+These videos were recorded on earlier test versions, before 0.1.5b.
+
 This repository holds downloads and manuals only. There is no source code here.
 
 ## Contents
