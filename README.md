@@ -291,6 +291,7 @@ Videos of Gambits Revamped running in XI Forever Offline:
 - https://youtu.be/EaI9bDOiY44
 - https://youtu.be/qGjzHNB0p54
 - https://youtu.be/eBnt3yoRARs
+- https://youtu.be/nQ9Jzn5r7N0
 
 Some of these were recorded on earlier test versions, so what you see may differ from the current release.
 
