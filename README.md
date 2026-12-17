@@ -13,6 +13,7 @@ This repository holds downloads and manuals only. There is no source code here.
 ## Contents
 
 - [What it does](#what-it-does)
+- [See it](#see-it)
 - [Everything in it, area by area](#everything-in-it-area-by-area)
 - [Which XI Forever versions it works with](#which-xi-forever-versions-it-works-with)
 - [Which download do I need?](#which-download-do-i-need)
@@ -45,6 +46,34 @@ This repository holds downloads and manuals only. There is no source code here.
 - **A small footprint.** Three small edits in XI Forever's server files, plus one Ashita load line. Everything else lives in its own folders.
 
 A mate does nothing from Gambits Revamped until you press **Activate** for her. A mate you have not activated plays as plain XI Forever.
+
+## See it
+
+Real screenshots of the `/gambit` window in the game. The squad bar is on top, with one tab per mate and your own character first. Some were taken on earlier test builds, so small details can differ from the current release.
+
+| Options | Gambit rows | Gear sets |
+|---|---|---|
+| ![Options menu: squad, look, lists, experimental](docs/img/gambits-options-menu.webp) | ![Gambit rows editor for the PLD: every gambit your character runs, with ON and OFF](docs/img/gambits-rows-editor.webp) | ![Gear sets: Offense, Defense, Idle and Casting sets and what is worn now](docs/img/gambits-gear-sets.webp) |
+
+| Call the squad from the window | The squad out and active (PLD) | The squad out and active (THF) |
+|---|---|---|
+| ![Nobody out: Call squad, Stop all and Ask in the squad bar](docs/img/gambits-call-squad.webp) | ![Five mates out and Active, Deactivate all, Squad actions ON, the PLD list](docs/img/gambits-squad-active-pld.webp) | ![Squad actions OFF, a mate's THF Full list with Movement 9 of 9](docs/img/gambits-squad-active-thf.webp) |
+
+| Gear Gambits (experimental) | Ask the squad and the Gambits button |
+|---|---|
+| ![Gear Gambits: the built-in GearSwap-style editor, live sets and what is worn now](docs/img/gambits-gear-gambits.webp) | ![The Ask the squad window and the floating Gambits button in game](docs/img/gambits-ask-and-button.webp) |
+
+From an earlier test build:
+
+| The window, a tour | Your own character's panel | Next to XI Forever's Squads window | In a fight |
+|---|---|---|---|
+| ![Gambits Revamped window tour, an early build](docs/img/window-tour-early-build.jpg) | ![The player panel and the action picker, an early build](docs/img/player-panel-early-build.jpg) | ![Gambits Revamped beside the Squads window, an early build](docs/img/gambits-next-to-squads-early-build.jpg) | ![The squad in a fight, an early build](docs/img/in-a-fight-early-build.jpg) |
+
+- You can call the squad straight from the Gambits Revamped window (Call squad), and Dismiss all sends them away again.
+- **Turning Squad actions OFF is recommended.** Your mates still follow, but only Gambits decides what they do. The bar shows "Squad actions: OFF" and the footer explains it.
+- **Gear Gambits** is the built-in GearSwap-style editor. It is in progress, needs more testing, and is off by default (Options, Experimental).
+
+The videos are further down, in [Videos](#videos).
 
 ## Everything in it, area by area
 
