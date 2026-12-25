@@ -4,7 +4,7 @@
 
 > **Version 0.1.5d and everything before it is the older, separate edition.** Those downloads stand on the [Releases page](https://github.com/SirTanta/gambits-revamped-releases/releases) of this repository. They were made for older versions of XI Forever, up to v0.4.30. **They do not fit v0.5.0 or v0.5.7.** The current version is 0.2.19. It comes inside TantaSuite: [download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 
-A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly). Version 0.2.19, an alpha.
+A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and **v0.5.7**. Version 0.2.19, an alpha.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
@@ -117,13 +117,6 @@ Say that it is about GambitsRevamped, which version you have, what you did and w
 7. Then play testing in the game.
 
 What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
-
-## Part of TantaSuite
-
-GambitsRevamped is one tab in TantaSuite, a window with all my add-ons for XI Forever Offline.
-
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 
