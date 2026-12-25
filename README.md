@@ -126,7 +126,7 @@ TantaSuite is a one-person project. That's why updates come only on the 1st and 
 
 ## Source code
 
-The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download, on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
+The source code of this release is on the wiki page [Source code](https://github.com/SirTanta/tantasuite-releases/wiki/Source-code). It is under the GPL-3.0, like the release itself.
 
 ## Videos of the older edition
 
