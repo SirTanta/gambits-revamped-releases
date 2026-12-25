@@ -1,1 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: Report a problem with GambitsRevamped
+    url: https://github.com/SirTanta/tantasuite-releases/issues/new
+    about: All reports are collected in one place. Start the title with [GambitsRevamped] and say which version you have.
