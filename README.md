@@ -22,6 +22,19 @@ A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and *
 
 GambitsRevamped lets you write what each mate of your squad does, in short lines. A gambit is one line: who it is about, when it applies, and what to do. "Ally under 50% HP: Cure." Your mate reads the list from the top and does the first line that fits. Gear for your mates and for your own character is in the same tab.
 
+## TantaSuite, all in one, and every add-on
+
+**[Download TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases/releases).** One file with all six add-ons, and you choose which ones you install. Its page: [TantaSuite](https://github.com/SirTanta/tantasuite-releases). Help for all of it: [the wiki](https://github.com/SirTanta/tantasuite-releases/wiki).
+
+| Add-on | What it is for | Its page | In the wiki |
+|---|---|---|---|
+| **GambitsRevamped** | Tell each mate what to do and when. Gear sets are in here too | [page](https://github.com/SirTanta/gambits-revamped-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Gambits-Revamped) |
+| **SquadsRevamped** | Call, dismiss, recall, and saved squads | [page](https://github.com/SirTanta/squads-revamped-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Squads-Revamped) |
+| **CampRevamped** | Pick a spot. Your mates hold it, pull, fight and rest | [page](https://github.com/SirTanta/camp-revamped-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Camp-Revamped) |
+| **Wayfarers (preview)** | Meet the other adventurers of your world and ask them along | [page](https://github.com/SirTanta/wayfarers-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Wayfarers) |
+| **Tactician** | What a monster is weak to, and lines to match | [page](https://github.com/SirTanta/tantatac-releases) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/Tactician) |
+| **AP XI Radar** | Nearby monsters, hunts, timers and spawn alerts | [page](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) | [help](https://github.com/SirTanta/tantasuite-releases/wiki/AP-XI-Radar) |
+
 ## Where it comes from
 
 GambitsRevamped started from **Gambits**, XI Forever Offline's own add-on (version 0.2.2). The window, the job tabs, and Export and Import began there, and its authors keep their rights to them. The squad mates themselves are the work of the XI Forever Offline team. The rules for what a mate can do are partly code from their server, and the game data behind the lists was read from its files. Gear for mates follows XI Forever's own gear sets: the moments and their words, the rules for pieces that do not go together, and which stats count. That server stands on **[Phoenix](https://github.com/phoenixffxi/Phoenix)**, and Phoenix on **[LandSandBoat](https://github.com/LandSandBoat/server)**. Four colour themes come from **FFXIPort** by wildthing.
