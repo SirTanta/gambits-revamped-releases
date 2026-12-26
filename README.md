@@ -2,6 +2,9 @@
 
 **Tell each mate what to do and when, one line at a time.**
 
+> ## Upgrade: GambitsRevamped is now part of TantaSuite
+> **[Download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases)** to get the current GambitsRevamped. It needs XI Forever Offline **v0.5.0** or **v0.5.7**. If you are on an older version, know that the launcher's Update button now goes to v0.5.8, which TantaSuite does not support yet, so wait before you update.
+
 > **Version 0.1.5d and everything before it is the older, separate edition.** Those downloads stand on the [Releases page](https://github.com/SirTanta/gambits-revamped-releases/releases) of this repository. They were made for older versions of XI Forever, up to v0.4.30. **They do not fit v0.5.0 or v0.5.7.** The current version is 0.2.19. It comes inside TantaSuite: [download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 
 A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and **v0.5.7**. Version 0.2.19, an alpha.
