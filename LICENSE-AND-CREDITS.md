@@ -1,12 +1,12 @@
 # GambitsRevamped: licence and credits
 
-GambitsRevamped 0.2.19, TantaSuite edition. Author: SirTanta.
+GambitsRevamped 0.2.19c, TantaSuite edition. Author: SirTanta.
 
 ## Licence
 
 Free software under the **GNU General Public License, version 3 (GPL-3.0)**, without any warranty. The full text is in `LICENSE` in the package and at [gnu.org](https://www.gnu.org/licenses/gpl-3.0.html).
 
-The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download, on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
+The source code of this release is in the file `TantaSuite-0.1.8e-source.zip`, beside the download, on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
 
 ## Where it comes from
 

@@ -5,9 +5,9 @@
 > ## Upgrade: GambitsRevamped is now part of TantaSuite
 > **[Download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases)** to get the current GambitsRevamped. It needs XI Forever Offline **v0.5.0** or **v0.5.7**. If you are on an older version, know that the launcher's Update button now goes to v0.5.8, which TantaSuite does not support yet, so wait before you update.
 
-> **Version 0.1.5d and everything before it is the older, separate edition.** Those downloads stand on the [Releases page](https://github.com/SirTanta/gambits-revamped-releases/releases) of this repository. They were made for older versions of XI Forever, up to v0.4.30. **They do not fit v0.5.0 or v0.5.7.** The current version is 0.2.19. It comes inside TantaSuite: [download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
+> **Version 0.1.5d and everything before it is the older, separate edition.** Those downloads stand on the [Releases page](https://github.com/SirTanta/gambits-revamped-releases/releases) of this repository. They were made for older versions of XI Forever, up to v0.4.30. **They do not fit v0.5.0 or v0.5.7.** The current version is 0.2.19c. It comes inside TantaSuite: [download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 
-A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and **v0.5.7**. Version 0.2.19, an alpha.
+A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and **v0.5.7**. Version 0.2.19c, an alpha.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
@@ -63,12 +63,12 @@ Every window has its own page in [the wiki](https://github.com/SirTanta/gambits-
 ## What you need
 
 - XI Forever Offline v0.5.0 or v0.5.7, both the game and the server, on Windows. The setup does not install on another version.
-- TantaSuite 0.1.8. This add-on is a tab in its window and does not run without it.
+- TantaSuite 0.1.8e. This add-on is a tab in its window and does not run without it.
 - New squad mates. Classic mates and Trusts stay with XI Forever.
 
 ## Install
 
-0. Download `TantaSuite-0.1.8.zip` from the [Releases page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
+0. Download `TantaSuite-0.1.8e.zip` from the [Releases page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 1. Close the game. Press **STOP** in the launcher and close the launcher.
 2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest, any other place works too.
 3. Start **TantaSuite Setup.bat**. Switch **GambitsRevamped** to **ON** and press **Install selected**.
