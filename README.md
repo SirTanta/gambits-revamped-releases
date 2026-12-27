@@ -63,12 +63,12 @@ Every window has its own page in [the wiki](https://github.com/SirTanta/gambits-
 ## What you need
 
 - XI Forever Offline v0.5.0 or v0.5.7, both the game and the server, on Windows. The setup does not install on another version.
-- TantaSuite 0.1.8e. This add-on is a tab in its window and does not run without it.
+- TantaSuite 0.1.8f. This add-on is a tab in its window and does not run without it.
 - New squad mates. Classic mates and Trusts stay with XI Forever.
 
 ## Install
 
-0. Download `TantaSuite-0.1.8e.zip` from the [Releases page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
+0. Download `TantaSuite-0.1.8f.zip` from the [Releases page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 1. Close the game. Press **STOP** in the launcher and close the launcher.
 2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest, any other place works too.
 3. Start **TantaSuite Setup.bat**. Switch **GambitsRevamped** to **ON** and press **Install selected**.
