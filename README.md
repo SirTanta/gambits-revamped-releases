@@ -116,7 +116,6 @@ It has its own window and its own installer. Use one of the two, not both. If th
 
 ## Known limits
 
-- **Sneak Attack and Trick Attack:** a mate who uses them may step to the side and stand in the wrong place. I am working on it.
 - New mates only. Classic mates and Trusts are left alone.
 - Resting, food, pets and turning to face something stay with XI Forever.
 - Lines that pull are not tested.
