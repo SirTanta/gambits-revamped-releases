@@ -3,17 +3,17 @@
 **Tell each mate what to do and when, one line at a time.**
 
 > ## Upgrade: GambitsRevamped is now part of TantaSuite
-> **[Download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases)** to get the current GambitsRevamped. It needs XI Forever Offline **v0.5.0** or **v0.5.7**. If you are on an older version, know that the launcher's Update button now goes to v0.5.8, which TantaSuite does not support yet, so wait before you update.
+> **[Download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases)** to get the current GambitsRevamped. It is made for XI Forever Offline **v0.5.10** and also installs on v0.5.0 and v0.5.7. Please stay on v0.5.10 for now.
 
-> **Version 0.1.5d and everything before it is the older, separate edition.** Those downloads stand on the [Releases page](https://github.com/SirTanta/gambits-revamped-releases/releases) of this repository. They were made for older versions of XI Forever, up to v0.4.30. **They do not fit v0.5.0 or v0.5.7.** The current version is 0.2.19c. It comes inside TantaSuite: [download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
+> **Version 0.1.5d and everything before it is the older, separate edition.** Those downloads stand on the [Releases page](https://github.com/SirTanta/gambits-revamped-releases/releases) of this repository. They were made for older versions of XI Forever, up to v0.4.30. **They do not fit v0.5.0 or later.** The current version is 0.2.20. It comes inside TantaSuite: [download TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
 
-A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and **v0.5.7**. Version 0.2.19c, an alpha.
+A free, unofficial add-on of TantaSuite. Version 0.2.20, a preview.
 
-**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
+For XI Forever Offline **v0.5.10**. It also installs on v0.5.0 and v0.5.7. Please stay on v0.5.10 for now: on a later version Setup changes nothing and says so.
 
-> **This is an alpha.** Things can go wrong. The setup keeps a copy of every file it changes. It can refuse a way back after an update of XI Forever, or when a saved copy is damaged; **Remove everything** takes TantaSuite out then: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove). I used an earlier test build, 0.2.8, in my own game. What was tested, and where, is in the [release notes](https://github.com/SirTanta/gambits-revamped-releases/releases).
+> **This is a preview.** Things can go wrong. The setup keeps a copy of every file it changes. It can refuse a way back after an update of XI Forever, or when a saved copy is damaged; **Remove everything** takes TantaSuite out then: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove). I used an earlier test build, 0.2.8, in my own game. What was tested, and where, is in the [release notes](https://github.com/SirTanta/gambits-revamped-releases/releases).
 
-**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
+**What was tested.** On a test server with v0.5.10 (with the build just before this one, whose server files are the same): the standard check with five mates and a fight, camp together with GambitsRevamped, and a mate put into a wall who comes out within seconds. Automatic tests: more than 5,600 for the mates and data and 1,145 for Gear pass. Six fail: five compare the tab with the older separate window, which looks different on purpose, and one does not allow any change to two files that I changed on purpose. I know of no fault in the add-on behind them. Nothing of this version was tested on v0.5.0 or v0.5.7. I have played TantaSuite 0.2.0 and fought with it in my game; the pictures here show its menus.
 
 **Download:** TantaSuite, all in one, on its [Releases page](https://github.com/SirTanta/tantasuite-releases/releases). There is no file in this repository for the current version.
 
@@ -24,6 +24,28 @@ A free, unofficial add-on of TantaSuite. For XI Forever Offline **v0.5.0** and *
 ## What it is
 
 GambitsRevamped lets you write what each mate of your squad does, in short lines. A gambit is one line: who it is about, when it applies, and what to do. "Ally under 50% HP: Cure." Your mate reads the list from the top and does the first line that fits. Gear for your mates and for your own character is in the same tab.
+
+## In the game
+
+![A Thief mate's list, with all five mates shown as Active.](docs/img/gambits-thief.webp)
+
+*A Thief mate's list, with all five mates shown as Active.*
+
+![A Bard's list with its lines in folding groups, and the last thing the mate did shown at the top.](docs/img/gambits-bard.webp)
+
+*A Bard's list with its lines in folding groups, and the last thing the mate did shown at the top.*
+
+![Picking what a line does, here from the wait and stop choices.](docs/img/gambits-pick-action.webp)
+
+*Picking what a line does, here from the wait and stop choices.*
+
+![Gear for my own character: saved sets, what I wear when, and what the gear gives.](docs/img/gear-sets.webp)
+
+*Gear for my own character: saved sets, what I wear when, and what the gear gives.*
+
+![A mate's pieces, place by place.](docs/img/gear-pieces.webp)
+
+*A mate's pieces, place by place.*
 
 ## TantaSuite, all in one, and every add-on
 
@@ -62,13 +84,13 @@ Every window has its own page in [the wiki](https://github.com/SirTanta/gambits-
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7, both the game and the server, on Windows. The setup does not install on another version.
-- TantaSuite 0.1.8f. This add-on is a tab in its window and does not run without it.
+- XI Forever Offline v0.5.10 (also installs on v0.5.0 and v0.5.7), both the game and the server, on Windows. The setup does not install on a later version.
+- TantaSuite 0.2.0. This add-on is a tab in its window and does not run without it.
 - New squad mates. Classic mates and Trusts stay with XI Forever.
 
 ## Install
 
-0. Download `TantaSuite-0.1.8f.zip` from the [Releases page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases).
+0. Download TantaSuite from its [Releases page](https://github.com/SirTanta/tantasuite-releases/releases).
 1. Close the game. Press **STOP** in the launcher and close the launcher.
 2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest, any other place works too.
 3. Start **TantaSuite Setup.bat**. Switch **GambitsRevamped** to **ON** and press **Install selected**.
@@ -94,14 +116,22 @@ It has its own window and its own installer. Use one of the two, not both. If th
 
 ## Known limits
 
-- **Sneak Attack and Trick Attack:** how they work together still has bugs. I am working on them.
+- **Sneak Attack and Trick Attack:** a mate who uses them may step to the side and stand in the wrong place. I am working on it.
 - New mates only. Classic mates and Trusts are left alone.
 - Resting, food, pets and turning to face something stay with XI Forever.
 - Lines that pull are not tested.
-- Gear for mates changes stats only, not the look. The stats changed on a test server; in the game itself I have not confirmed it yet.
+- Gear for mates changes stats only, not the look.
 - Some texts still call every mate "she".
 
 The whole list: [Known limits](https://github.com/SirTanta/gambits-revamped-releases/wiki/Known-limits).
+
+## Known faults
+
+- **The monster can go straight back to a Black Mage.** The nuke that comes with GambitsRevamped waits until a tank has held the monster for 3 seconds. Against a monster far above your levels that can be too short. Switch the nuke OFF for such a fight.
+- **A second Warrior may do nothing.** In one player's game an Active Warrior never used a gambit, Provoke included, while the other Warrior did. I could not repeat it and do not know the cause yet. A Provoke gambit made by hand worked for the other one.
+- When the server refuses a change of list, the button tries for up to 45 seconds, and then says that the server did not answer.
+- The Paladin and Ninja lists look for extra monsters on the party. For New mates they probably find none.
+- A mage does not know where a zone line is. Do not camp right beside one.
 
 ## Report a problem
 
@@ -119,7 +149,7 @@ Say that it is about GambitsRevamped, which version you have, what you did and w
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
+What this version has really passed is on the page [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
 
 ## One person
 
